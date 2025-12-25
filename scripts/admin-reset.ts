@@ -1,0 +1,59 @@
+import { PrismaClient } from '@prisma/client'
+import bcrypt from 'bcrypt'
+
+const prisma = new PrismaClient()
+
+async function main() {
+  const email = 'admin@har-bor.org'
+  const password = 'ChangeMe123!'
+
+  console.log('🔐 Resetting admin user...')
+  console.log('Email:', email)
+
+  // Hash password
+  const hashedPassword = await bcrypt.hash(password, 10)
+  console.log('✅ Password hashed')
+
+  // Upsert admin user (always update password to ensure it's correct)
+  const admin = await prisma.adminUser.upsert({
+    where: { email },
+    update: {
+      password: hashedPassword,
+      active: true,
+      name: 'Admin User',
+    },
+    create: {
+      email,
+      password: hashedPassword,
+      name: 'Admin User',
+      active: true,
+    },
+  })
+
+  console.log('✅ Admin user ready:')
+  console.log('  - ID:', admin.id)
+  console.log('  - Email:', admin.email)
+  console.log('  - Active:', admin.active)
+
+  // Verify the password works
+  const testResult = await bcrypt.compare(password, admin.password)
+  if (!testResult) {
+    console.error('❌ ERROR: Password verification failed!')
+    process.exit(1)
+  }
+
+  console.log('✅ Password verification: PASS')
+  console.log('\n🎉 Admin credentials:')
+  console.log('  Email: admin@har-bor.org')
+  console.log('  Password: ChangeMe123!')
+}
+
+main()
+  .catch((e) => {
+    console.error('❌ Error:', e)
+    process.exit(1)
+  })
+  .finally(async () => {
+    await prisma.$disconnect()
+  })
+

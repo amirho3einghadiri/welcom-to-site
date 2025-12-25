@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services & Support",
+    "portfolio": "Portfolio",
+    "about": "À Propos",
+    "contact": "Contact",
+    "comparison": "Comparaison"
+  },
+  "home": {
+    "title": "Votre Port Technique Sûr",
+    "subtitle": "Plans de Support Annuels avec Conception de Site Web Gratuite",
+    "cta": "Commencer",
+    "ctaSecondary": "Voir les Plans",
+    "heroDescription": "Nous proposons des plans de support annuels qui maintiennent votre entreprise à flot. Chaque plan comprend une conception et un développement de site web gratuits.",
+    "features": {
+      "title": "Pourquoi Choisir Har-Bor?",
+      "freeDesign": {
+        "title": "Conception de Site Web Gratuite",
+        "description": "Chaque plan annuel comprend une conception et un développement de site web complets sans frais supplémentaires."
+      },
+      "annualSupport": {
+        "title": "Support Annuel",
+        "description": "Tarification prévisible avec un support complet tout au long de l'année."
+      },
+      "technicalExpertise": {
+        "title": "Expertise Technique",
+        "description": "Développeurs et designers experts à votre service."
+      },
+      "scalable": {
+        "title": "Solutions Évolutives",
+        "description": "Plans qui évoluent avec les besoins de votre entreprise."
+      }
+    },
+    "plans": {
+      "title": "Choisissez Votre Port",
+      "subtitle": "Tous les plans comprennent une conception de site web gratuite et un support annuel"
+    },
+    "testimonials": {
+      "title": "Ce Que Disent Nos Clients"
+    }
+  },
+  "pricing": {
+    "title": "Plans Tarifaires",
+    "subtitle": "Plans de Support Annuels",
+    "safeHarbor": {
+      "name": "Port Sûr",
+      "price": "799 €",
+      "period": "/an",
+      "description": "Parfait pour les petites entreprises qui démarrent"
+    },
+    "businessHarbor": {
+      "name": "Port Business",
+      "price": "1 499 €",
+      "period": "/an",
+      "description": "Choix le plus populaire pour les entreprises en croissance",
+      "popular": "Le Plus Populaire"
+    },
+    "enterpriseHarbor": {
+      "name": "Port Entreprise",
+      "price": "2 999 €",
+      "period": "/an",
+      "description": "Pour les entreprises nécessitant un support premium"
+    },
+    "cta": "Choisir le Plan",
+    "features": {
+      "websiteDesign": "Conception & Développement de Site Web Gratuit",
+      "annualSupport": "Support & Maintenance Annuels",
+      "updates": "Mises à Jour Régulières",
+      "security": "Surveillance de la Sécurité",
+      "backups": "Sauvegardes Quotidiennes",
+      "performance": "Optimisation des Performances",
+      "prioritySupport": "Support Prioritaire",
+      "dedicatedManager": "Responsable de Compte Dédié",
+      "customFeatures": "Développement de Fonctionnalités Personnalisées"
+    }
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Discutons de la façon dont nous pouvons aider votre entreprise",
+    "name": "Nom",
+    "email": "Email",
+    "company": "Entreprise",
+    "phone": "Téléphone",
+    "message": "Message",
+    "submit": "Envoyer le Message",
+    "success": "Merci! Nous vous répondrons bientôt.",
+    "error": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "chat": {
+    "title": "Chat de Support",
+    "placeholder": "Tapez votre message...",
+    "send": "Envoyer",
+    "minimize": "Réduire",
+    "open": "Ouvrir le Chat",
+    "connecting": "Connexion...",
+    "connected": "Connecté",
+    "disconnected": "Déconnecté"
+  },
+  "footer": {
+    "description": "Votre port technique sûr pour le support et la conception de sites web.",
+    "quickLinks": "Liens Rapides",
+    "legal": "Légal",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation",
+    "rights": "Tous droits réservés"
+  }
+}
+

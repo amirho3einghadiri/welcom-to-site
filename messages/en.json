@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services & Support",
+    "portfolio": "Portfolio",
+    "about": "About Us",
+    "contact": "Contact",
+    "comparison": "Comparison"
+  },
+  "home": {
+    "title": "Your Technical Safe Harbor",
+    "subtitle": "Annual Website Support Plans with Free Website Design",
+    "cta": "Get Started",
+    "ctaSecondary": "View Plans",
+    "heroDescription": "We provide annual website support plans that keep your business sailing smoothly. Every plan includes free website design and development.",
+    "hero": {
+      "badge": "100% Free Website Design Included"
+    },
+    "stats": {
+      "projects": "Projects Completed",
+      "satisfaction": "Client Satisfaction",
+      "support": "Support Available",
+      "languages": "Languages"
+    },
+    "features": {
+      "title": "Why Choose Har-Bor?",
+      "subtitle": "Everything you need for a successful online presence",
+      "freeDesign": {
+        "title": "Free Website Design",
+        "description": "Every annual plan includes a complete website design and development at no extra cost."
+      },
+      "annualSupport": {
+        "title": "Annual Support",
+        "description": "Predictable pricing with comprehensive support throughout the year."
+      },
+      "technicalExpertise": {
+        "title": "Technical Expertise",
+        "description": "Expert developers and designers at your service."
+      },
+      "scalable": {
+        "title": "Scalable Solutions",
+        "description": "Plans that grow with your business needs."
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "subtitle": "Simple, transparent, and designed for your success",
+      "step1": {
+        "title": "Contact Us",
+        "description": "Reach out and tell us about your project. We'll discuss your needs and recommend the best plan."
+      },
+      "step2": {
+        "title": "Free Design & Development",
+        "description": "We design and build your website at no extra cost. Your vision, our expertise."
+      },
+      "step3": {
+        "title": "Ongoing Support",
+        "description": "Enjoy peace of mind with annual support, maintenance, and updates included in your plan."
+      }
+    },
+    "plans": {
+      "title": "Choose Your Harbor",
+      "subtitle": "All plans include free website design and annual support"
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "subtitle": "Trusted by businesses worldwide"
+    },
+    "caseStudies": {
+      "title": "Success Stories",
+      "subtitle": "See how we've helped businesses thrive",
+      "viewAll": "View All Case Studies"
+    },
+    "finalCta": {
+      "title": "Ready to Set Sail?",
+      "description": "Get your free website design and start your journey with har-bor today.",
+      "button": "Get Started Now"
+    }
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Annual Support Plans",
+    "safeHarbor": {
+      "name": "Safe Harbor",
+      "price": "€799",
+      "period": "/year",
+      "description": "Perfect for small businesses getting started"
+    },
+    "businessHarbor": {
+      "name": "Business Harbor",
+      "price": "€1,499",
+      "period": "/year",
+      "description": "Most popular choice for growing businesses",
+      "popular": "Most Popular"
+    },
+    "enterpriseHarbor": {
+      "name": "Enterprise Harbor",
+      "price": "€2,999",
+      "period": "/year",
+      "description": "For enterprises requiring premium support"
+    },
+    "cta": "Choose Plan",
+    "features": {
+      "websiteDesign": "Free Website Design & Development",
+      "annualSupport": "Annual Support & Maintenance",
+      "updates": "Regular Updates",
+      "security": "Security Monitoring",
+      "backups": "Daily Backups",
+      "performance": "Performance Optimization",
+      "prioritySupport": "Priority Support",
+      "dedicatedManager": "Dedicated Account Manager",
+      "customFeatures": "Custom Feature Development"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Let's discuss how we can help your business",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send Message",
+    "success": "Thank you! We'll get back to you soon.",
+    "error": "Something went wrong. Please try again."
+  },
+  "chat": {
+    "title": "Support Chat",
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "minimize": "Minimize",
+    "open": "Open Chat",
+    "connecting": "Connecting...",
+    "connected": "Connected",
+    "disconnected": "Disconnected"
+  },
+  "portfolio": {
+    "title": "Our Portfolio",
+    "subtitle": "Showcasing successful projects and transformations we've delivered",
+    "noStudies": "No case studies available yet.",
+    "ctaText": "Want to see your project here?",
+    "ctaButton": "Start Your Project",
+    "backToPortfolio": "Back to Portfolio",
+    "challenge": "The Challenge",
+    "solution": "Our Solution",
+    "results": "Results",
+    "ctaTitle": "Ready to Start Your Project?",
+    "ctaDescription": "Let's discuss how we can help transform your business with a professional website."
+  },
+  "footer": {
+    "description": "Your technical safe harbor for website support and design.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved"
+  }
+}
+
